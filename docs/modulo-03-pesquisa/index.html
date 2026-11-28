@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 3 — Pesquisa e resumos — IA no Dia a Dia</title>
+<meta name="description" content="Treinamento IA no Dia a Dia: Módulo 3 — Pesquisa e resumos.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <button class="menu-btn" type="button" aria-label="Abrir navegação" aria-expanded="false">☰</button>
+  <div class="marca">
+    <span class="marca-icone" aria-hidden="true">✦</span>
+    <span class="marca-texto">IA no Dia a Dia <small>treinamento hands-on</small></span>
+  </div>
+  <div class="progresso" role="status" aria-label="Progresso no treinamento">
+    <div class="progresso-barra"><div class="progresso-preenchimento" id="progresso-fill"></div></div>
+    <span class="progresso-texto" id="progresso-texto">0 de 7 concluídos</span>
+  </div>
+</header>
+<div class="layout">
+  <nav class="lateral" id="lateral" aria-label="Trilha do treinamento">
+    <p class="nav-grupo">Comece aqui</p>
+    <a href="../index.html" data-rota="">Visão geral</a>
+    <a href="../setup.html" data-rota="setup">Preparação do ambiente</a>
+    <a href="../como-usar.html" data-rota="como-usar">Como usar este material</a>
+    <a href="../guia-facilitador.html" data-rota="guia-facilitador">Guia do facilitador</a>
+    <p class="nav-grupo">Módulos</p>
+    <a href="../modulo-01-fundamentos/index.html" data-rota="modulo-01-fundamentos">1 · Fundamentos</a>
+    <a href="../modulo-02-escrita/index.html" data-rota="modulo-02-escrita">2 · Escrita assistida</a>
+    <a href="index.html" data-rota="modulo-03-pesquisa" class="ativo" aria-current="page">3 · Pesquisa e resumos</a>
+    <a href="../modulo-04-dados/index.html" data-rota="modulo-04-dados">4 · Planilhas e dados</a>
+    <a href="../modulo-05-rotinas/index.html" data-rota="modulo-05-rotinas">5 · Rotinas e produtividade</a>
+    <a href="../modulo-06-responsavel/index.html" data-rota="modulo-06-responsavel">6 · Uso responsável</a>
+    <p class="nav-grupo">Prática final</p>
+    <a href="../projeto-final.html" data-rota="projeto-final">Projeto final</a>
+    <p class="nav-grupo">Recursos</p>
+    <a href="../recursos/index.html" data-rota="recursos">Central de recursos</a>
+    <a href="../recursos/biblioteca-prompts.html" data-rota="recursos/biblioteca-prompts">Biblioteca de prompts</a>
+    <a href="../recursos/glossario.html" data-rota="recursos/glossario">Glossário</a>
+    <a href="../recursos/faq.html" data-rota="recursos/faq">Perguntas frequentes</a>
+  </nav>
+  <main class="conteudo" id="conteudo" tabindex="-1">
+    <article id="pagina">
+<h1 id="modulo-3-pesquisa-e-resumos">Módulo 3 — Pesquisa e resumos</h1><p>Assistentes de IA leem textos longos em segundos. Neste módulo você aprende a resumir documentos, extrair o que importa e — parte mais importante — checar o resultado antes de confiar.</p><h2 id="objetivos">Objetivos</h2><ul><li>Resumir textos longos em formatos úteis para o trabalho</li><li>Extrair decisões, pendências e números de documentos</li><li>Verificar informações antes de repassar adiante</li></ul><h2 id="resumos-que-servem-para-trabalhar">Resumos que servem para trabalhar</h2><p>Resumo bom é resumo com formato definido. Peça a estrutura que você precisa:</p><pre><code>Abaixo está um artigo de 10 páginas sobre atendimento ao cliente.
+Entregue:
+1. Um parágrafo com a ideia central.
+2. Cinco aprendizados práticos em tópicos.
+3. Três frases que eu poderia citar em uma apresentação, com a página de cada uma.
+
+Artigo: [cole o texto aqui]</code></pre><p>Outros formatos úteis: tabela comparativa, linha do tempo, lista de prós e contras e &quot;explique como se eu tivesse 5 minutos antes da reunião&quot;.</p><h2 id="extraindo-o-que-importa">Extraindo o que importa</h2><p>Para atas, contratos e relatórios, peça extração dirigida em vez de resumo genérico:</p><pre><code>Leia a ata abaixo e extraia:
+- Decisões tomadas (com quem decidiu, se mencionado)
+- Pendências, cada uma com responsável e prazo
+- Pontos de divergência que ficaram sem solução
+Se algum item não estiver no texto, escreva &quot;não consta&quot; em vez de deduzir.</code></pre><p>A última instrução é proposital: ela reduz as chances de o assistente completar lacunas com invenção.</p><h2 id="checando-antes-de-confiar">Checando antes de confiar</h2><p>Use este semáforo sempre que a resposta trouxer fatos, números ou recomendações:</p><table><thead><tr><th>Sinal</th><th>Quando acende</th><th>O que fazer</th></tr></thead><tbody><tr><td>Verde</td><td>Resumo de um texto que você colou</td><td>Confira por amostragem antes de repassar</td></tr><tr><td>Amarelo</td><td>Explicação geral sem números ou datas</td><td>Use como ponto de partida, não como fonte</td></tr><tr><td>Vermelho</td><td>Datas, leis, estatísticas ou &quot;estudos mostram&quot;</td><td>Confira na fonte oficial antes de qualquer uso</td></tr></tbody></table><div class="admonicao aviso"><p class="admonicao-titulo">Atenção</p><p>Assistentes de IA podem inventar referências que parecem reais: links quebrados, artigos que não existem, estatísticas sem origem. Se a informação vai para um cliente, um relatório ou uma decisão, a checagem na fonte não é opcional.</p></div><h2 id="exercicio-3-resumo-com-checagem">Exercício 3 — Resumo com checagem</h2><ul><li class="task-list-item"><input type="checkbox" disabled> Escolha um texto real de trabalho (ata, artigo ou relatório)</li><li class="task-list-item"><input type="checkbox" disabled> Peça um resumo no formato que você realmente usaria</li><li class="task-list-item"><input type="checkbox" disabled> Confira 3 informações do resumo contra o texto original</li><li class="task-list-item"><input type="checkbox" disabled> Peça ao assistente as fontes de uma afirmação do resumo</li><li class="task-list-item"><input type="checkbox" disabled> Anote o que ele acertou e o que precisou de correção sua</li></ul><details><summary>Ver gabarito</summary><p>Um bom resultado mostra postura de editor, não de leitor passivo:</p><ul><li>O resumo pedido tinha formato e público definidos</li><li>Você encontrou pelo menos um detalhe para corrigir ou confirmar</li><li>O pedido de fontes revelou o que é citação real e o que é paráfrase</li></ul><p>Exemplo de pedido de verificação para usar sempre:</p><pre><code>Da sua resposta anterior, quais afirmações vieram literalmente do texto que
+colei e quais foram interpretação sua? Liste as duas categorias separadamente.</code></pre><p>Se você terminou o exercício mais desconfiado do que começou, o objetivo foi cumprido.</p></details><h2 id="proximo-passo">Próximo passo</h2><p>Siga para o <a href="../modulo-04-dados/index.html">Módulo 4</a> para aplicar a mesma lógica a planilhas e números. Dúvidas sobre erros e invenções da IA estão nas <a href="../recursos/faq.html">Perguntas frequentes</a>.</p><h2 id="quiz-fixe-o-essencial">Quiz — fixe o essencial</h2><div class="tia-quiz" data-tia-quiz><div class="tia-questao"><p class="tia-pergunta">Qual é a melhor forma de pedir um resumo útil?</p><button type="button" data-opcao="0" data-correta="false">&quot;Resuma este texto.&quot; sem mais detalhes</button><button type="button" data-opcao="1" data-correta="true">Definindo o formato: tópicos, tabela, público e tamanho</button><button type="button" data-opcao="2" data-correta="false">Pedindo o resumo mais longo possível</button><button type="button" data-opcao="3" data-correta="false">Colando o texto sem nenhuma instrução</button><p class="tia-retorno" hidden>Formato definido — estrutura, público e tamanho — transforma resumo genérico em material de trabalho.</p></div><div class="tia-questao"><p class="tia-pergunta">O assistente citou uma estatística com link. Sinal vermelho: o que fazer?</p><button type="button" data-opcao="0" data-correta="false">Usar direto, pois links passam credibilidade</button><button type="button" data-opcao="1" data-correta="true">Abrir a fonte e conferir o dado antes de repassar</button><button type="button" data-opcao="2" data-correta="false">Pedir mais três estatísticas para comparar</button><button type="button" data-opcao="3" data-correta="false">Reformular a frase para parecer menos técnica</button><p class="tia-retorno" hidden>Links e números podem ser inventados: dado que vai adiante se confere na fonte.</p></div><div class="tia-questao"><p class="tia-pergunta">Para extrair pendências de uma ata, o pedido ideal…</p><button type="button" data-opcao="0" data-correta="false">Pede um resumo geral e torce para as pendências aparecerem</button><button type="button" data-opcao="1" data-correta="true">Lista os campos desejados e manda escrever &quot;não consta&quot; no que faltar</button><button type="button" data-opcao="2" data-correta="false">Cola a ata sem instrução para não enviesar</button><button type="button" data-opcao="3" data-correta="false">Pede apenas as decisões, ignorando prazos</button><p class="tia-retorno" hidden>Extração dirigida com regra para lacunas reduz invenção e entrega tabela pronta para usar.</p></div></div><p class="tia-concluir"><button type="button" data-tia-modulo="modulo-03-pesquisa">Marcar módulo como concluído</button></p><nav class="tia-rodape"><a class="tia-ant" href="../modulo-02-escrita/index.html">← Módulo 2 · Escrita</a><a class="tia-prox" href="../modulo-04-dados/index.html">Módulo 4 · Dados →</a></nav>
+    </article>
+    <footer class="site-rodape">
+      <p>Treinamento <strong>IA no Dia a Dia</strong> · material aberto para estudo e aplicação em workshops.</p>
+    </footer>
+  </main>
+</div>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 2 — Escrita assistida — IA no Dia a Dia</title>
+<meta name="description" content="Treinamento IA no Dia a Dia: Módulo 2 — Escrita assistida.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <button class="menu-btn" type="button" aria-label="Abrir navegação" aria-expanded="false">☰</button>
+  <div class="marca">
+    <span class="marca-icone" aria-hidden="true">✦</span>
+    <span class="marca-texto">IA no Dia a Dia <small>treinamento hands-on</small></span>
+  </div>
+  <div class="progresso" role="status" aria-label="Progresso no treinamento">
+    <div class="progresso-barra"><div class="progresso-preenchimento" id="progresso-fill"></div></div>
+    <span class="progresso-texto" id="progresso-texto">0 de 7 concluídos</span>
+  </div>
+</header>
+<div class="layout">
+  <nav class="lateral" id="lateral" aria-label="Trilha do treinamento">
+    <p class="nav-grupo">Comece aqui</p>
+    <a href="../index.html" data-rota="">Visão geral</a>
+    <a href="../setup.html" data-rota="setup">Preparação do ambiente</a>
+    <a href="../como-usar.html" data-rota="como-usar">Como usar este material</a>
+    <a href="../guia-facilitador.html" data-rota="guia-facilitador">Guia do facilitador</a>
+    <p class="nav-grupo">Módulos</p>
+    <a href="../modulo-01-fundamentos/index.html" data-rota="modulo-01-fundamentos">1 · Fundamentos</a>
+    <a href="index.html" data-rota="modulo-02-escrita" class="ativo" aria-current="page">2 · Escrita assistida</a>
+    <a href="../modulo-03-pesquisa/index.html" data-rota="modulo-03-pesquisa">3 · Pesquisa e resumos</a>
+    <a href="../modulo-04-dados/index.html" data-rota="modulo-04-dados">4 · Planilhas e dados</a>
+    <a href="../modulo-05-rotinas/index.html" data-rota="modulo-05-rotinas">5 · Rotinas e produtividade</a>
+    <a href="../modulo-06-responsavel/index.html" data-rota="modulo-06-responsavel">6 · Uso responsável</a>
+    <p class="nav-grupo">Prática final</p>
+    <a href="../projeto-final.html" data-rota="projeto-final">Projeto final</a>
+    <p class="nav-grupo">Recursos</p>
+    <a href="../recursos/index.html" data-rota="recursos">Central de recursos</a>
+    <a href="../recursos/biblioteca-prompts.html" data-rota="recursos/biblioteca-prompts">Biblioteca de prompts</a>
+    <a href="../recursos/glossario.html" data-rota="recursos/glossario">Glossário</a>
+    <a href="../recursos/faq.html" data-rota="recursos/faq">Perguntas frequentes</a>
+  </nav>
+  <main class="conteudo" id="conteudo" tabindex="-1">
+    <article id="pagina">
+<h1 id="modulo-2-escrita-assistida">Módulo 2 — Escrita assistida</h1><p>E-mails, relatórios, apresentações: boa parte do dia é escrita. Neste módulo você aprende a tirar o rascunho do zero com IA e a iterar até o texto final, sem perder o seu estilo.</p><h2 id="objetivos">Objetivos</h2><ul><li>Transformar pedidos vagos em pedidos que geram bons rascunhos</li><li>Ajustar tom e tamanho para cada público</li><li>Iterar sobre o rascunho em vez de aceitar a primeira versão</li></ul><h2 id="pedido-fraco-pedido-forte">Pedido fraco, pedido forte</h2><p>O mesmo assistente, com pedidos diferentes, entrega textos muito diferentes:</p><table><thead><tr><th>Pedido fraco</th><th>Pedido forte</th></tr></thead><tbody><tr><td>Escreva um e-mail de cobrança</td><td>Sou do financeiro. Escreva uma cobrança educada para um cliente com fatura de 15 dias em atraso, oferecendo parcelamento em 2 vezes. Máximo 6 linhas, tom firme mas cordial</td></tr><tr><td>Faça um resumo da reunião</td><td>Abaixo está a ata da reunião de hoje. Gere um resumo com decisões, pendências e responsáveis, em tópicos, para enviar no grupo do projeto</td></tr><tr><td>Melhore este texto</td><td>Reescreva o texto abaixo corrigindo gramática e deixando as frases mais curtas. Mantenha o tom informal e não mude os números</td></tr></tbody></table><p>Repare que o pedido forte sempre responde: <strong>quem é o público, o que precisa acontecer e como o texto deve se parecer</strong>.</p><h2 id="ajustando-tom-e-publico">Ajustando tom e público</h2><p>Descreva o leitor e o tom como você descreveria para um colega:</p><pre><code>Reescreva o aviso abaixo para dois públicos:
+1. Equipe interna, tom direto e informal, máximo 4 linhas.
+2. Clientes, tom educado e tranquilizador, máximo 6 linhas.
+Mantenha a data e o horário exatamente como estão.
+
+Aviso original: [...]</code></pre><p>Pedir duas versões lado a lado é um ótimo truque: você compara, combina o melhor de cada uma e aprende rápido o que funciona para cada público.</p><h2 id="itere-em-vez-de-aceitar">Itere em vez de aceitar</h2><p>A primeira resposta raramente é a final. Trate o rascunho como ponto de partida e peça ajustes específicos:</p><pre><code>Gostei da estrutura. Agora:
+1. Encurte o segundo parágrafo para 2 frases.
+2. Troque &quot;solução inovadora&quot; por uma descrição concreta do que muda para o cliente.
+3. Termine com uma pergunta que convide resposta.</code></pre><p>Pedidos de ajuste funcionam melhor quando apontam <strong>o quê</strong> mudar e <strong>por quê</strong>, não apenas &quot;melhore&quot;.</p><h2 id="exercicio-2-reescreva-um-e-mail-real">Exercício 2 — Reescreva um e-mail real</h2><ul><li class="task-list-item"><input type="checkbox" disabled> Escolha um e-mail ou aviso real que você precisa enviar</li><li class="task-list-item"><input type="checkbox" disabled> Escreva o pedido com público, objetivo e formato</li><li class="task-list-item"><input type="checkbox" disabled> Gere o rascunho e marque 2 trechos que você mudaria</li><li class="task-list-item"><input type="checkbox" disabled> Peça os ajustes em um segundo pedido, apontando o quê e por quê</li><li class="task-list-item"><input type="checkbox" disabled> Faça a revisão final: fatos, números, nomes e tom</li></ul><details><summary>Ver gabarito</summary><p>Confira se o seu processo teve estas marcas de um bom uso:</p><ul><li>O pedido dizia quem recebe o texto e o que ele precisa provocar</li><li>O segundo pedido citava trechos específicos, não um &quot;melhore&quot; genérico</li><li>Você mudou pelo menos uma frase com as próprias mãos no final</li></ul><p>Exemplo de pedido inicial bem montado:</p><pre><code>Preciso avisar minha equipe de 8 pessoas que a entrega do relatório mensal
+mudou de sexta para quarta. Escreva um aviso direto e informal, máximo 4 linhas,
+terminando com o novo prazo em destaque.</code></pre><p>Se o texto final parece algo que você escreveria — só que em menos tempo —, está ótimo.</p></details><h2 id="proximo-passo">Próximo passo</h2><p>Siga para o <a href="../modulo-03-pesquisa/index.html">Módulo 3</a> para resumir e pesquisar com checagem de fontes. Mais modelos prontos estão na <a href="../recursos/biblioteca-prompts.html">Biblioteca de prompts</a>.</p><h2 id="quiz-fixe-o-essencial">Quiz — fixe o essencial</h2><div class="tia-quiz" data-tia-quiz><div class="tia-questao"><p class="tia-pergunta">Qual pedido tende a gerar o melhor e-mail de cobrança?</p><button type="button" data-opcao="0" data-correta="false">&quot;Escreva um e-mail de cobrança.&quot;</button><button type="button" data-opcao="1" data-correta="true">Um pedido com público, situação da dívida, objetivo e limite de linhas</button><button type="button" data-opcao="2" data-correta="false">Um pedido com muitos adjetivos e sem prazo</button><button type="button" data-opcao="3" data-correta="false">O mesmo pedido repetido três vezes seguidas</button><p class="tia-retorno" hidden>Detalhes de público, objetivo e formato guiam o rascunho para perto do texto final.</p></div><div class="tia-questao"><p class="tia-pergunta">Como ajustar o tom de um texto com IA?</p><button type="button" data-opcao="0" data-correta="false">Pedindo &quot;um tom bom&quot; e torcendo</button><button type="button" data-opcao="1" data-correta="false">Usando sempre o tom formal para parecer profissional</button><button type="button" data-opcao="2" data-correta="true">Descrevendo o leitor e o tom desejado, com exemplo se possível</button><button type="button" data-opcao="3" data-correta="false">Trocando de assistente até o tom sair certo por acaso</button><p class="tia-retorno" hidden>Tom se descreve como para um colega: quem lê, em que situação, com que sentimento.</p></div><div class="tia-questao"><p class="tia-pergunta">O rascunho veio genérico demais. Qual é a melhor reação?</p><button type="button" data-opcao="0" data-correta="false">Aceitar e enviar assim mesmo para economizar tempo</button><button type="button" data-opcao="1" data-correta="false">Começar tudo do zero em outro assistente</button><button type="button" data-opcao="2" data-correta="true">Apontar o que mudar e pedir uma nova versão</button><button type="button" data-opcao="3" data-correta="false">Pedir apenas &quot;melhore&quot; sem dizer o quê</button><p class="tia-retorno" hidden>Iteração específica — o quê mudar e por quê — é o que transforma rascunho em texto final.</p></div></div><p class="tia-concluir"><button type="button" data-tia-modulo="modulo-02-escrita">Marcar módulo como concluído</button></p><nav class="tia-rodape"><a class="tia-ant" href="../modulo-01-fundamentos/index.html">← Módulo 1 · Fundamentos</a><a class="tia-prox" href="../modulo-03-pesquisa/index.html">Módulo 3 · Pesquisa →</a></nav>
+    </article>
+    <footer class="site-rodape">
+      <p>Treinamento <strong>IA no Dia a Dia</strong> · material aberto para estudo e aplicação em workshops.</p>
+    </footer>
+  </main>
+</div>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 1 — Fundamentos: o que a IA faz bem — IA no Dia a Dia</title>
+<meta name="description" content="Treinamento IA no Dia a Dia: Módulo 1 — Fundamentos: o que a IA faz bem.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <button class="menu-btn" type="button" aria-label="Abrir navegação" aria-expanded="false">☰</button>
+  <div class="marca">
+    <span class="marca-icone" aria-hidden="true">✦</span>
+    <span class="marca-texto">IA no Dia a Dia <small>treinamento hands-on</small></span>
+  </div>
+  <div class="progresso" role="status" aria-label="Progresso no treinamento">
+    <div class="progresso-barra"><div class="progresso-preenchimento" id="progresso-fill"></div></div>
+    <span class="progresso-texto" id="progresso-texto">0 de 7 concluídos</span>
+  </div>
+</header>
+<div class="layout">
+  <nav class="lateral" id="lateral" aria-label="Trilha do treinamento">
+    <p class="nav-grupo">Comece aqui</p>
+    <a href="../index.html" data-rota="">Visão geral</a>
+    <a href="../setup.html" data-rota="setup">Preparação do ambiente</a>
+    <a href="../como-usar.html" data-rota="como-usar">Como usar este material</a>
+    <a href="../guia-facilitador.html" data-rota="guia-facilitador">Guia do facilitador</a>
+    <p class="nav-grupo">Módulos</p>
+    <a href="index.html" data-rota="modulo-01-fundamentos" class="ativo" aria-current="page">1 · Fundamentos</a>
+    <a href="../modulo-02-escrita/index.html" data-rota="modulo-02-escrita">2 · Escrita assistida</a>
+    <a href="../modulo-03-pesquisa/index.html" data-rota="modulo-03-pesquisa">3 · Pesquisa e resumos</a>
+    <a href="../modulo-04-dados/index.html" data-rota="modulo-04-dados">4 · Planilhas e dados</a>
+    <a href="../modulo-05-rotinas/index.html" data-rota="modulo-05-rotinas">5 · Rotinas e produtividade</a>
+    <a href="../modulo-06-responsavel/index.html" data-rota="modulo-06-responsavel">6 · Uso responsável</a>
+    <p class="nav-grupo">Prática final</p>
+    <a href="../projeto-final.html" data-rota="projeto-final">Projeto final</a>
+    <p class="nav-grupo">Recursos</p>
+    <a href="../recursos/index.html" data-rota="recursos">Central de recursos</a>
+    <a href="../recursos/biblioteca-prompts.html" data-rota="recursos/biblioteca-prompts">Biblioteca de prompts</a>
+    <a href="../recursos/glossario.html" data-rota="recursos/glossario">Glossário</a>
+    <a href="../recursos/faq.html" data-rota="recursos/faq">Perguntas frequentes</a>
+  </nav>
+  <main class="conteudo" id="conteudo" tabindex="-1">
+    <article id="pagina">
+<h1 id="modulo-1-fundamentos-o-que-a-ia-faz-bem">Módulo 1 — Fundamentos: o que a IA faz bem</h1><p>Antes de sair pedindo, vale entender com quem você está falando. Este módulo apresenta o assistente de IA em linguagem simples e a fórmula dos bons pedidos, que você vai usar no treinamento inteiro.</p><h2 id="objetivos">Objetivos</h2><ul><li>Explicar com suas palavras o que um assistente de IA sabe fazer</li><li>Reconhecer tarefas em que ele ajuda muito e onde ele falha</li><li>Montar pedidos com contexto, tarefa clara e formato esperado</li></ul><h2 id="um-estagiario-genial-sem-contexto-nenhum">Um estagiário genial, sem contexto nenhum</h2><p>Pense no assistente de IA como um estagiário extremamente capaz que chegou hoje: lê rápido, escreve bem, sabe um pouco de tudo — mas não conhece sua empresa, seus clientes nem o que você quer dizer com &quot;aquele relatório de sempre&quot;.</p><p>Isso explica as duas regras de ouro do treinamento:</p><ol><li><strong>Quanto mais contexto, melhor a resposta.</strong> Ele não adivinha o óbvio.</li><li><strong>Tudo que importa precisa de revisão sua.</strong> Ele escreve com confiança mesmo quando erra.</li></ol><h2 id="onde-ele-ajuda-muito-e-onde-falha">Onde ele ajuda muito e onde falha</h2><table><thead><tr><th>Tarefa do dia a dia</th><th>A IA ajuda muito</th><th>Exige cuidado humano</th></tr></thead><tbody><tr><td>Rascunhar e-mails e textos</td><td>Sim: primeiro rascunho em segundos</td><td>Revise tom e fatos antes de enviar</td></tr><tr><td>Resumir textos longos</td><td>Sim: atas, artigos e relatórios</td><td>Confira números e nomes próprios</td></tr><tr><td>Sugerir ideias e opções</td><td>Sim: brainstorm sem julgamento</td><td>Você escolhe o que faz sentido</td></tr><tr><td>Criar fórmulas de planilha</td><td>Sim: explique o cálculo desejado</td><td>Teste a fórmula com seus dados</td></tr><tr><td>Datas, leis e fatos recentes</td><td>Não: pode inventar com segurança</td><td>Confira sempre na fonte oficial</td></tr><tr><td>Decisões sobre pessoas</td><td>Não: promoções, demissões, diagnósticos</td><td>A decisão final é sempre humana</td></tr></tbody></table><div class="admonicao nota"><p class="admonicao-titulo">Nota</p><p>Assistentes de IA não navegam na sua cabeça nem na intranet da empresa. Se a resposta depende de uma informação interna, cole essa informação no pedido ou não haverá como ele acertar. O <a href="../modulo-06-responsavel/index.html">Módulo 6</a> mostra o que pode e o que não pode ser colado.</p></div><h2 id="a-formula-de-um-bom-pedido">A fórmula de um bom pedido</h2><p>Bons pedidos quase sempre têm três ingredientes: <strong>contexto</strong>, <strong>tarefa</strong> e <strong>formato</strong>.</p><pre><code>Contexto: Sou analista de suporte e preciso responder um cliente insatisfeito.
+A entrega atrasou 5 dias por uma greve de transportadoras.
+
+Tarefa: Escreva uma resposta educada pedindo desculpas, explicando o motivo
+sem culpar o cliente e oferecendo um cupom de 10% na próxima compra.
+
+Formato: E-mail curto, de no máximo 8 linhas, tom profissional e empático.</code></pre><p>Compare com &quot;escreva um e-mail de desculpas&quot;: o segundo pedido funciona, mas o primeiro já vem pronto para enviar. Nos próximos módulos você vai praticar essa fórmula em escrita, pesquisa, planilhas e rotinas.</p><h2 id="exercicio-1-seu-primeiro-pedido-completo">Exercício 1 — Seu primeiro pedido completo</h2><ul><li class="task-list-item"><input type="checkbox" disabled> Abra seu assistente de IA e pense em uma tarefa real de escrita</li><li class="task-list-item"><input type="checkbox" disabled> Escreva o pedido usando os três ingredientes: contexto, tarefa e formato</li><li class="task-list-item"><input type="checkbox" disabled> Leia a resposta e anote uma coisa boa e uma coisa a melhorar</li><li class="task-list-item"><input type="checkbox" disabled> Faça um segundo pedido ajustando o que não ficou bom</li><li class="task-list-item"><input type="checkbox" disabled> Salve a versão final para comparar com o gabarito abaixo</li></ul><details><summary>Ver gabarito</summary><p>Um bom resultado para este exercício tem:</p><ul><li>Pedido com as três partes explícitas (mesmo que curtas)</li><li>Segunda tentativa que muda algo específico, por exemplo o tom ou o tamanho</li><li>Resposta final revisada por você antes de &quot;enviar de verdade&quot;</li></ul><p>Exemplo de ajuste na segunda tentativa:</p><pre><code>Gostei do rascunho. Reescreva com tom menos formal, como se eu falasse com
+um cliente parceiro de longa data, e reduza para 5 linhas.</code></pre><p>Se a sua segunda versão ficou claramente melhor que a primeira, o exercício cumpriu o objetivo.</p></details><h2 id="proximo-passo">Próximo passo</h2><p>Siga para o <a href="../modulo-02-escrita/index.html">Módulo 2</a>, onde a fórmula vira prática de escrita: e-mails, documentos e revisão de textos. Termos desconhecidos estão no <a href="../recursos/glossario.html">Glossário</a>.</p><h2 id="quiz-fixe-o-essencial">Quiz — fixe o essencial</h2><div class="tia-quiz" data-tia-quiz><div class="tia-questao"><p class="tia-pergunta">Qual é a melhor forma de pensar sobre um assistente de IA?</p><button type="button" data-opcao="0" data-correta="false">Um buscador que mostra links de sites</button><button type="button" data-opcao="1" data-correta="true">Um estagiário muito capaz que precisa de contexto</button><button type="button" data-opcao="2" data-correta="false">Uma planilha que calcula tudo sozinha</button><button type="button" data-opcao="3" data-correta="false">Um arquivo que guarda documentos com segurança</button><p class="tia-retorno" hidden>Ele escreve bem e sabe muito, mas não conhece seu contexto: quem informa o contexto é você.</p></div><div class="tia-questao"><p class="tia-pergunta">Um bom pedido costuma incluir…</p><button type="button" data-opcao="0" data-correta="false">Apenas a pergunta, o mais curta possível</button><button type="button" data-opcao="1" data-correta="false">Anexos grandes, sempre</button><button type="button" data-opcao="2" data-correta="true">Contexto, tarefa clara e formato esperado</button><button type="button" data-opcao="3" data-correta="false">Termos técnicos para parecer profissional</button><p class="tia-retorno" hidden>Contexto diz a situação, a tarefa diz o que fazer e o formato diz como entregar.</p></div><div class="tia-questao"><p class="tia-pergunta">A resposta trouxe um dado que parece inventado. O que fazer?</p><button type="button" data-opcao="0" data-correta="false">Usar direto, pois a IA raramente erra</button><button type="button" data-opcao="1" data-correta="false">Repetir exatamente o mesmo pedido</button><button type="button" data-opcao="2" data-correta="false">Trocar de assistente e aceitar a nova resposta</button><button type="button" data-opcao="3" data-correta="true">Pedir as fontes e conferir antes de usar</button><p class="tia-retorno" hidden>Assistentes escrevem com confiança mesmo quando erram: fatos importantes se conferem na fonte.</p></div></div><p class="tia-concluir"><button type="button" data-tia-modulo="modulo-01-fundamentos">Marcar módulo como concluído</button></p><nav class="tia-rodape"><a class="tia-ant" href="../guia-facilitador.html">← Guia do facilitador</a><a class="tia-prox" href="../modulo-02-escrita/index.html">Módulo 2 · Escrita →</a></nav>
+    </article>
+    <footer class="site-rodape">
+      <p>Treinamento <strong>IA no Dia a Dia</strong> · material aberto para estudo e aplicação em workshops.</p>
+    </footer>
+  </main>
+</div>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

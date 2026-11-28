@@ -1,0 +1,17 @@
+name: Validar site estático
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validar páginas HTML
+        run: node .github/workflows/smoke-test.js

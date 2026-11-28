@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Módulo 4 — Planilhas e dados sem programar — IA no Dia a Dia</title>
+<meta name="description" content="Treinamento IA no Dia a Dia: Módulo 4 — Planilhas e dados sem programar.">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <button class="menu-btn" type="button" aria-label="Abrir navegação" aria-expanded="false">☰</button>
+  <div class="marca">
+    <span class="marca-icone" aria-hidden="true">✦</span>
+    <span class="marca-texto">IA no Dia a Dia <small>treinamento hands-on</small></span>
+  </div>
+  <div class="progresso" role="status" aria-label="Progresso no treinamento">
+    <div class="progresso-barra"><div class="progresso-preenchimento" id="progresso-fill"></div></div>
+    <span class="progresso-texto" id="progresso-texto">0 de 7 concluídos</span>
+  </div>
+</header>
+<div class="layout">
+  <nav class="lateral" id="lateral" aria-label="Trilha do treinamento">
+    <p class="nav-grupo">Comece aqui</p>
+    <a href="../index.html" data-rota="">Visão geral</a>
+    <a href="../setup.html" data-rota="setup">Preparação do ambiente</a>
+    <a href="../como-usar.html" data-rota="como-usar">Como usar este material</a>
+    <a href="../guia-facilitador.html" data-rota="guia-facilitador">Guia do facilitador</a>
+    <p class="nav-grupo">Módulos</p>
+    <a href="../modulo-01-fundamentos/index.html" data-rota="modulo-01-fundamentos">1 · Fundamentos</a>
+    <a href="../modulo-02-escrita/index.html" data-rota="modulo-02-escrita">2 · Escrita assistida</a>
+    <a href="../modulo-03-pesquisa/index.html" data-rota="modulo-03-pesquisa">3 · Pesquisa e resumos</a>
+    <a href="index.html" data-rota="modulo-04-dados" class="ativo" aria-current="page">4 · Planilhas e dados</a>
+    <a href="../modulo-05-rotinas/index.html" data-rota="modulo-05-rotinas">5 · Rotinas e produtividade</a>
+    <a href="../modulo-06-responsavel/index.html" data-rota="modulo-06-responsavel">6 · Uso responsável</a>
+    <p class="nav-grupo">Prática final</p>
+    <a href="../projeto-final.html" data-rota="projeto-final">Projeto final</a>
+    <p class="nav-grupo">Recursos</p>
+    <a href="../recursos/index.html" data-rota="recursos">Central de recursos</a>
+    <a href="../recursos/biblioteca-prompts.html" data-rota="recursos/biblioteca-prompts">Biblioteca de prompts</a>
+    <a href="../recursos/glossario.html" data-rota="recursos/glossario">Glossário</a>
+    <a href="../recursos/faq.html" data-rota="recursos/faq">Perguntas frequentes</a>
+  </nav>
+  <main class="conteudo" id="conteudo" tabindex="-1">
+    <article id="pagina">
+<h1 id="modulo-4-planilhas-e-dados-sem-programar">Módulo 4 — Planilhas e dados sem programar</h1><p>Você não precisa aprender fórmulas decoradas nem programação: basta descrever o cálculo com palavras e deixar o assistente montar a fórmula. Este módulo cobre fórmulas, limpeza de listas e leitura de números.</p><h2 id="objetivos">Objetivos</h2><ul><li>Pedir fórmulas de planilha descrevendo o cálculo em palavras</li><li>Limpar e padronizar listas com ajuda da IA</li><li>Resumir tabelas em conclusões legíveis para a equipe</li></ul><h2 id="formulas-a-partir-de-palavras">Fórmulas a partir de palavras</h2><p>Descreva as colunas e o resultado esperado; o assistente devolve a fórmula pronta:</p><pre><code>Minha planilha tem: coluna A com o nome do vendedor, coluna B com o valor
+da venda e coluna C com a data (formato dia/mês/ano).
+
+Monte a fórmula para somar as vendas da vendedora &quot;Marina&quot; no mês de março.
+Uso Google Planilhas em português.</code></pre><p>Sempre informe o programa e o idioma, porque nomes de função mudam entre eles. Depois cole a fórmula, confira o resultado em duas ou três linhas e só então arraste.</p><h2 id="limpando-listas-baguncadas">Limpando listas bagunçadas</h2><p>Nomes duplicados, telefones em formatos diferentes, espaços sobrando: descreva o padrão desejado e cole uma amostra pequena para testar.</p><table><thead><tr><th>Tarefa de limpeza</th><th>Exemplo de pedido</th></tr></thead><tbody><tr><td>Padronizar telefones</td><td>Formate estes telefones no padrão (11) 91234-5678. Liste os que não der para interpretar</td></tr><tr><td>Remover duplicados</td><td>Desta lista de e-mails, aponte os duplicados e gere a lista final sem repetições</td></tr><tr><td>Separar nome e sobrenome</td><td>Separe em duas colunas: primeiro nome e restante. Mantenha a ordem original</td></tr><tr><td>Classificar respostas</td><td>Classifique cada resposta aberta como Elogio, Reclamação ou Sugestão e conte cada grupo</td></tr></tbody></table><p>Trabalhe por amostras: valide o método em 10 linhas antes de aplicar em 10 mil.</p><h2 id="lendo-os-numeros">Lendo os números</h2><p>Com a tabela pronta, peça um resumo executivo para compartilhar com a equipe:</p><pre><code>Abaixo está o resumo de vendas do trimestre por região (valores em reais).
+Escreva um parágrafo com o destaque positivo, um com o ponto de atenção e
+três perguntas que os dados ainda não respondem. Não invente valores:
+use apenas os números da tabela.
+
+Tabela: [cole a tabela aqui]</code></pre><p>Pedir &quot;perguntas que os dados não respondem&quot; evita conclusões apressadas e mostra para a equipe que a análise foi honesta.</p><h2 id="exercicio-4-formula-real-da-sua-planilha">Exercício 4 — Fórmula real da sua planilha</h2><ul><li class="task-list-item"><input type="checkbox" disabled> Abra uma planilha real onde você faz um cálculo repetitivo</li><li class="task-list-item"><input type="checkbox" disabled> Descreva o cálculo em palavras, com nomes das colunas</li><li class="task-list-item"><input type="checkbox" disabled> Cole a fórmula sugerida e teste em 3 linhas</li><li class="task-list-item"><input type="checkbox" disabled> Se der erro, cole a mensagem de erro e peça a correção</li><li class="task-list-item"><input type="checkbox" disabled> Salve a fórmula funcionando com um comentário do que ela faz</li></ul><details><summary>Ver gabarito</summary><p>Confira os pontos que indicam domínio da técnica:</p><ul><li>A descrição incluía colunas, exemplo de valores e o programa usado</li><li>Você testou antes de aplicar na planilha inteira</li><li>Diante de erro, você colou a mensagem de erro em vez de desistir</li></ul><p>Exemplo de pedido de correção que funciona bem:</p><pre><code>A fórmula retornou o erro #VALOR! na linha 4. As células B4 e C4 contêm
+&quot;12,50&quot; e &quot;3&quot; como texto. Ajuste a fórmula para converter texto em número.</code></pre><p>Se a fórmula final funciona e você entende o que ela faz, está pronto para o próximo módulo.</p></details><h2 id="proximo-passo">Próximo passo</h2><p>Siga para o <a href="../modulo-05-rotinas/index.html">Módulo 5</a> para organizar reuniões, tarefas e templates. Se algum termo técnico apareceu no caminho, veja o <a href="../recursos/glossario.html">Glossário</a>.</p><h2 id="quiz-fixe-o-essencial">Quiz — fixe o essencial</h2><div class="tia-quiz" data-tia-quiz><div class="tia-questao"><p class="tia-pergunta">Qual é o melhor jeito de pedir uma fórmula de planilha?</p><button type="button" data-opcao="0" data-correta="false">&quot;Me dê uma fórmula boa.&quot; e adaptar depois</button><button type="button" data-opcao="1" data-correta="true">Descrever colunas, cálculo e programa, com exemplo de valores</button><button type="button" data-opcao="2" data-correta="false">Colar a planilha inteira sem explicar nada</button><button type="button" data-opcao="3" data-correta="false">Pedir a fórmula em inglês para parecer avançado</button><p class="tia-retorno" hidden>Colunas, cálculo desejado, programa e exemplo: com isso a fórmula vem pronta para colar.</p></div><div class="tia-questao"><p class="tia-pergunta">Antes de aplicar a limpeza na lista inteira, o ideal é…</p><button type="button" data-opcao="0" data-correta="false">Aplicar direto para economizar tempo</button><button type="button" data-opcao="1" data-correta="true">Testar o método em uma amostra pequena</button><button type="button" data-opcao="2" data-correta="false">Apagar as linhas que parecem erradas</button><button type="button" data-opcao="3" data-correta="false">Pedir três métodos e misturar os resultados</button><p class="tia-retorno" hidden>Amostra primeiro: valida o acerto sem risco de estragar milhares de linhas.</p></div><div class="tia-questao"><p class="tia-pergunta">Ao pedir análise de uma tabela, por que pedir &quot;perguntas sem resposta&quot;?</p><button type="button" data-opcao="0" data-correta="false">Para deixar o texto mais longo</button><button type="button" data-opcao="1" data-correta="false">Para mostrar que a IA sabe muito</button><button type="button" data-opcao="2" data-correta="true">Para evitar conclusões apressadas além do que os dados mostram</button><button type="button" data-opcao="3" data-correta="false">Para impressionar a equipe com jargão</button><p class="tia-retorno" hidden>Boas análises declaram seus limites: o que os dados mostram e o que ainda falta saber.</p></div></div><p class="tia-concluir"><button type="button" data-tia-modulo="modulo-04-dados">Marcar módulo como concluído</button></p><nav class="tia-rodape"><a class="tia-ant" href="../modulo-03-pesquisa/index.html">← Módulo 3 · Pesquisa</a><a class="tia-prox" href="../modulo-05-rotinas/index.html">Módulo 5 · Rotinas →</a></nav>
+    </article>
+    <footer class="site-rodape">
+      <p>Treinamento <strong>IA no Dia a Dia</strong> · material aberto para estudo e aplicação em workshops.</p>
+    </footer>
+  </main>
+</div>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
